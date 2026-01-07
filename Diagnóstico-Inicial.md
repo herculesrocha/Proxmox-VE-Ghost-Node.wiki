@@ -4,3 +4,5 @@
 ```bash
 hostname
 hostname -f
+
+Falha no hostname -f indica erro em /etc/hosts
