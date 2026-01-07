@@ -23,8 +23,7 @@ Todos os procedimentos aqui documentados devem ser executados por administradore
 
 ## 📖 Índice
 
-### 🧠 Incidente e Contexto
-- [[Ghost Node — Rename Incorreto de Node]]
+### 🧠 Contexto do Incidente [[Ghost Node — Rename Incorreto de Node]]
 
 ### 🔍 Diagnóstico
 - [[Diagnostico Inicial]]
