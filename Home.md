@@ -23,10 +23,22 @@ Todos os procedimentos aqui documentados devem ser executados por administradore
 
 ## 📖 Índice
 
+### 🧠 Incidente e Contexto
 - [[Ghost Node — Rename Incorreto de Node]]
-- [[Diagnóstico Inicial]]
-- [[Procedimento de Correção]]
-- [[Erros Comuns e Explicações]]
-- [[Validação e Pós-Correção]]
-- [[Boas Práticas e Prevenção]]
+
+### 🔍 Diagnóstico
+- [[Diagnostico Inicial]]
+
+### 🛠️ Correção
+- [[Procedimento de Correcao]]
+
+### ⚠️ Erros e Comportamentos Comuns
+- [[Erros Comuns]]
+
+### ✅ Validação e Pós-Incidente
+- [[Validacao e Pos-Correcao]]
+
+### 🛡️ Boas Práticas e Prevenção
+- [[Boas Praticas]]
+
 
