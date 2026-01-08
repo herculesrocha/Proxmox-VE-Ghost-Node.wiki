@@ -15,6 +15,11 @@ Formato esperado:
 ```text
 IP_DO_HOST fqdn_do_node nome_do_node
 ```
+Exemplo:
+```text
+127.0.0.1 localhost
+192.168.126.48 proxmox.exemplo.com proxmox
+```
 
 3️⃣ Verificar nodes conhecidos
 ```bash
@@ -26,11 +31,12 @@ Mais de um diretório indica ghost node
 ```bash
 pvesh get /cluster/resources
 ```
+Procure por:
+status: unknown
+VMs e storages em nodes diferentes
 unknown indica inconsistência estrutural
+
 ```yaml
-
----
-
 ## 📄 Página 3 — Procedimento de Correção
 
 **Arquivo:** `Procedimento-de-Correcao.md`
@@ -53,3 +59,5 @@ Manter como node oficial aquele onde **já estão as VMs**.
 hostnamectl set-hostname NOME_CORRETO_DO_NODE
 
 ```
+
+---
