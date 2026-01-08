@@ -32,32 +32,8 @@ Mais de um diretório indica ghost node
 pvesh get /cluster/resources
 ```
 Procure por:
-status: unknown
-VMs e storages em nodes diferentes
-unknown indica inconsistência estrutural
+- status: unknown
+- VMs e storages em nodes diferentes
+- unknown indica inconsistência estrutural
 
-```yaml
-## 📄 Página 3 — Procedimento de Correção
 
-**Arquivo:** `Procedimento-de-Correcao.md`
-
-```md
-# Procedimento de Correção — Ghost Node
-
-⚠️ Não reinicie o host durante o procedimento.
-
----
-
-## 🎯 Estratégia
-
-Manter como node oficial aquele onde **já estão as VMs**.
-
----
-
-## 1️⃣ Ajustar hostname
-```bash
-hostnamectl set-hostname NOME_CORRETO_DO_NODE
-
-```
-
----
