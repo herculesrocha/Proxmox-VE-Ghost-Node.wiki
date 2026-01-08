@@ -7,7 +7,7 @@
 - Reinstalação para mudança de nome \
 &nbsp;&nbsp;&nbsp; Reinstalar o host \
 &nbsp;&nbsp;&nbsp; ou \
-&nbsp;&nbsp;&nbsp; Criar cluster e migrar VMs \
+&nbsp;&nbsp;&nbsp; Criar cluster e migrar VMs 
 - Cluster + migração de VMs
 - Documentar mudanças de infraestrutura
 - Restringir acesso root (observe bem isso)
