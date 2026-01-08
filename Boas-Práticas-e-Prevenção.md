@@ -1,0 +1,13 @@
+🚫 Evite
+- Renomear node em produção
+- Editar /etc/pve sem diagnóstico
+- Reboot durante incidente
+
+✅ Recomendações
+- Reinstalação para mudança de nome
+    Reinstalar o host
+    ou
+    Criar cluster e migrar VMs
+- Cluster + migração de VMs
+- Documentar mudanças de infraestrutura
+- Restringir acesso root (observe bem isso)
