@@ -5,7 +5,7 @@
 
 ✅ Recomendações
 - Reinstalação para mudança de nome
-    Reinstalar o host
+&nbsp;&nbsp;&nbsp; Reinstalar o host
     ou
     Criar cluster e migrar VMs
 - Cluster + migração de VMs
