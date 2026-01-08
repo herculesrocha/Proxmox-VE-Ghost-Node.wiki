@@ -35,5 +35,3 @@ Procure por:
 - status: <mark>unknown</mark>
 - VMs e storages em nodes diferentes
 - <mark>unknown</mark> indica inconsistência estrutural
-
-
