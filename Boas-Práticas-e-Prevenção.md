@@ -4,7 +4,7 @@
 - Reboot durante incidente
 
 ✅ Recomendações
-- Reinstalação para mudança de nome
+- Reinstalação para mudança de nome \
 &nbsp;&nbsp;&nbsp; Reinstalar o host
     ou
     Criar cluster e migrar VMs
