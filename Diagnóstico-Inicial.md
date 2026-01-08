@@ -36,4 +36,6 @@ Procure por:
 - VMs e storages em nodes diferentes
 - unknown indica inconsistência estrutural
 
+<mark>Este texto está realçado</mark>
+
 
