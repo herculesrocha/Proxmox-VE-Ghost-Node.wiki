@@ -39,7 +39,7 @@ hostname
 hostname -f
 pvesh get /cluster/resources
 ```
-Resultado esperado: \
+Resultado esperado:
 - Apenas um node
 - Status online
 - Interface web sem ❓
