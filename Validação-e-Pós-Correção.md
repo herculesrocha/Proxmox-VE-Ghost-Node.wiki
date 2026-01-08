@@ -12,9 +12,7 @@ Resultado esperado:
 - Interface web sem ❓
 - VMs e storages corretamente associados
 
-🧹 Pós-correção (Recomendado)
-Backup da configuração
+🧹 Pós-correção = Backup da configuração (Recomendado)
 ```bash
 tar czvf backup-etc-pve-$(date +%F).tar.gz /etc/pve
 ```
-
