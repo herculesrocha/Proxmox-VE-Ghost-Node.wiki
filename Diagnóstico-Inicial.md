@@ -32,10 +32,8 @@ Mais de um diretório indica ghost node
 pvesh get /cluster/resources
 ```
 Procure por:
-- status: unknown
+- status: <mark>unknown</mark>
 - VMs e storages em nodes diferentes
-- unknown indica inconsistência estrutural
-
-<mark>Este texto está realçado</mark>
+- <mark>unknown</mark> indica inconsistência estrutural
 
 
