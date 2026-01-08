@@ -2,7 +2,7 @@
 ```text
 corosync.conf does not exist
 ```
-✔ Esperado em nó único.
+✔ Esperado em nó único. \
 Esse comando só é válido em ambientes com cluster configurado.
 
 ❌ mv retorna "Directory not empty" \
